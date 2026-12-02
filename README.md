@@ -46,6 +46,9 @@ enhance, and redistribute as you see fit.
 
 ## Releases
 
+### 2.1.7
+Stop using the deprecated `CONN_CLASS_CLOUD_POLL` constant. Device class stays `local_polling` in the manifest.
+
 ### 2.1.6
 Fix error from giving AQI a unit. HA wants aqi set to none
 
